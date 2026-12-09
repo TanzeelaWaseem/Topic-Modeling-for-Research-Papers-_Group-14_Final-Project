@@ -1,0 +1,11 @@
+Evaluation Section,Model / Group,Metric,Score,Details
+ROUGE Lexical Evaluation,Qwen3 Closest Semantic Match,ROUGE-1 / ROUGE-2 / ROUGE-L,0.3342 / 0.048 / 0.1626,"1,000 papers"
+ROUGE Lexical Evaluation,Least-Related Paper (Baseline),ROUGE-1 / ROUGE-2 / ROUGE-L,0.2395 / 0.0173 / 0.1236,"1,000 papers"
+Custom Full-Body Verification,"Topic 0: Graph, Neural, Networks",Full-Body Agreement (%),89.3%,333/373 papers confirmed
+Custom Full-Body Verification,"Topic 1: Image, Diffusion, 3D",Full-Body Agreement (%),84.6%,192/227 papers confirmed
+Custom Full-Body Verification,"Topic 2: Language, Llms, Llm",Full-Body Agreement (%),81.7%,161/197 papers confirmed
+Custom Full-Body Verification,"Topic 3: Policy, Rl, Reinforcement",Full-Body Agreement (%),89.6%,103/115 papers confirmed
+Custom Full-Body Verification,"Topic 4: Fairness, Tabular, Distribution",Full-Body Agreement (%),94.3%,83/88 papers confirmed
+Custom Full-Body Verification,OVERALL (All 5 Topics),Overall Full-Body Agreement (%),87.2%,872/1000 papers confirmed
+Bonus: Unsupervised vs. Supervised HF,Unsupervised: Qwen/Qwen3-Embedding-0.6B (0 Train),Topic Acc / Full-Body Match,N/A (No Labels) | 74.0% (222/300),0 papers (Zero-shot) (0.25s)
+Bonus: Unsupervised vs. Supervised HF,Supervised: distilbert-base-uncased (Fine-Tuned),Topic Acc / Full-Body Match,84.3% (253/300) | 83.3% (250/300),700 labeled papers (46.63s)
