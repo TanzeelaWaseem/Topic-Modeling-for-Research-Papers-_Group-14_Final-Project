@@ -21,7 +21,7 @@ The motivation behind this project was to identify more efficient ways of doing 
 
 ### How to run the code
 
-1. Download or open the notebook: Open 'Topic_Modeling_Group_14.ipynb' in Google Colab (or clone this repo and upload the .ipynb to Colab).
+1. Download or open the notebook: Open ('Topic_Modeling_Group_14.ipynb') in Google Colab (or clone this repo and upload the .ipynb to Colab).
 2. Select a GPU runtime: In Colab, go to Runtime → Change runtime type → T4 GPU so Qwen3-Embedding-0.6B and DistilBERT run fast (~1–2 minutes total).
 3. Run all cells in order: Click Runtime → Run all (or run cell-by-cell from top to bottom) to stream the dataset, clean the 1,000 papers, generate Qwen3 embeddings & topic groups, run the ROUGE and full-body evaluations, and generate all charts in results/figures/.
 
