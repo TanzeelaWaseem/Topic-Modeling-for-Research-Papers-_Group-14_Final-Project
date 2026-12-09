@@ -37,7 +37,7 @@ The motivation behind this project was to identify more efficient ways of doing 
 
 ### Strengths & Limitations
 * **Strengths:** `Qwen/Qwen3-Embedding-0.6B` captures deep semantic relationships from titles and abstracts alone while remaining lightweight and fast, enabling an unsupervised-to-supervised pipeline scalable for R&D trend scouting.
-* **Limitations & Challenges:** Because all papers belong to the broader AI domain, overlapping subtopics caused occasional boundary mismatches; additionally, working with unlabeled, zipped data required custom full-body verification and manual checks rather than standard supervised model evaluation metric like, confusion-matrix.
+* **Limitations & Challenges:** Because all papers belong to the broader AI domain, overlapping subtopics caused occasional boundary mismatches; additionally, working with unlabeled, zipped data required custom full-body verification and manual checks rather than standard supervised model evaluation metrics like, confusion-matrix.
 
 ## How to run the code
 
@@ -50,7 +50,7 @@ The motivation behind this project was to identify more efficient ways of doing 
 
 
 
-*Note: We defined the business objective, selected the `prism_paper_data` dataset and `Qwen/Qwen3-Embedding-0.6B` model, identified and removed peer-review noise during data cleaning, designed the custom evaluation and supervised comparison strategy, and wrote all analysis, observations, and conclusions. Gemini in Colab was used as a coding assistant to generate Python boilerplate for data loading, clustering, evaluation metrics, and visualizations from our prompts, with every output verified and refined by us*
+*Note: We defined the business objective, selected the `prism_paper_data` dataset and `Qwen/Qwen3-Embedding-0.6B` model, identified and removed peer-review noise during data cleaning, designed the custom evaluation and supervised comparison strategy, and wrote all analysis, observations, and conclusions. Gemini in Colab was used as a coding assistant to generate Python boilerplate for data loading, clustering, evaluation metrics, and visualizations from our prompts, with every output verified and refined by us.*
 
 
 
